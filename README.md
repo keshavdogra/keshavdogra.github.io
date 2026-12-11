@@ -2,7 +2,7 @@
 <a id="working-papers"></a> 
 
 **[The Language of Prices: Firms’ Price Setting and Passthrough Behavior in their Own Words](https://keshavdogra.github.io/papers/price_setting.pdf)** \
-with [Sebastian Heise](https://www.sebastianheise.com/), [Edward Knotek](https://www.clevelandfed.org/people/profiles/k/knotek-edward-s-ii), [Brent Meyer](https://www.atlantafed.org/research/economists/meyer-brent), [Robert Rich](https://www.clevelandfed.org/people/profiles/r/rich-robert-w), [Raphael Schoenle](https://people.brandeis.edu/~schoenle/), [Giorgio Topa](https://www.newyorkfed.org/research/economists/topa), [Wilbert van der Klaauw](https://www.newyorkfed.org/research/economists/vanderklaauw), and [Wändi Bruine de Bruin](https://priceschool.usc.edu/people/wandi-bruine-de-bruin/) \
+with [Sebastian Heise](https://www.sebastianheise.com/), [Edward Knotek](https://www.clevelandfed.org/people/profiles/k/knotek-edward-s-ii), [Brent Meyer](https://www.atlantafed.org/research/economists/meyer-brent), [Robert Rich](https://www.clevelandfed.org/people/profiles/r/rich-robert-w), [Raphael Schoenle](https://sites.google.com/brandeis.edu/raphaelschoenle), [Giorgio Topa](https://www.newyorkfed.org/research/economists/topa), [Wilbert van der Klaauw](https://www.newyorkfed.org/research/economists/vanderklaauw), and [Wändi Bruine de Bruin](https://priceschool.usc.edu/people/wandi-bruine-de-bruin/) \
 [NY Fed Staff Report No. 1217](https://www.newyorkfed.org/research/staff_reports/sr1217.html) \
 A previous version of this paper was circulated under the title "Estimates of Cost-Price Passthrough from Business Survey Data", and appeared as [NY Fed Staff Report No. 1062](https://www.newyorkfed.org/research/staff_reports/sr1062.html)
 
