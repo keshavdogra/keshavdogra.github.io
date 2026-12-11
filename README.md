@@ -1,6 +1,11 @@
 ## Working Papers
 <a id="working-papers"></a> 
 
+**[The Language of Prices: Firms’ Price Setting and Passthrough Behavior in their Own Words](https://keshavdogra.github.io/papers/price_setting.pdf)** \
+with [Sebastian Heise](https://www.sebastianheise.com/), [Edward Knotek](https://www.clevelandfed.org/people/profiles/k/knotek-edward-s-ii), [Brent Meyer](https://www.atlantafed.org/research/economists/meyer-brent), [Robert Rich](https://www.clevelandfed.org/people/profiles/r/rich-robert-w), [Raphael Schoenle](https://people.brandeis.edu/~schoenle/), [Giorgio Topa](https://www.newyorkfed.org/research/economists/topa), [Wilbert van der Klaauw](https://www.newyorkfed.org/research/economists/vanderklaauw), and [Wändi Bruine de Bruin](https://priceschool.usc.edu/people/wandi-bruine-de-bruin/) \
+[NY Fed Staff Report No. 1217](https://www.newyorkfed.org/research/staff_reports/sr1217.html) \
+A previous version of this paper was circulated under the title "Estimates of Cost-Price Passthrough from Business Survey Data", and appeared as [NY Fed Staff Report No. 1062](https://www.newyorkfed.org/research/staff_reports/sr1062.html)
+
 **[Is the Green Transition Inflationary?](https://keshavdogra.github.io/papers/DNdiGDo_climate_inflation%20v3.pdf)** \
 with [Marco Del Negro](https://www.newyorkfed.org/research/economists/delnegro) and [Julian di Giovanni](https://julian.digiovanni.ca/) \
 [NY Fed Staff Report No. 1053](https://www.newyorkfed.org/research/staff_reports/sr1053), [CEPR Discussion Paper 17906](https://cepr.org/publications/dp17906)
@@ -16,10 +21,6 @@ with [Nina Boyarchenko](https://www.newyorkfed.org/research/economists/Boyarchen
 with [James Best](https://sites.google.com/site/jamesalaricbest/)\
 R&R, *Journal of the European Economic Association*\
 [NY Fed Staff Report No. 1072](https://www.newyorkfed.org/research/staff_reports/sr1072.html)
-
-**[Estimates of Cost-Price Passthrough from Business Survey Data](https://keshavdogra.github.io/papers/dogra_et_al_cost_price_passthrough.pdf)** \
-with [Sebastian Heise](https://www.sebastianheise.com/), [Edward Knotek](https://www.clevelandfed.org/people/profiles/k/knotek-edward-s-ii), [Brent Meyer](https://www.atlantafed.org/research/economists/meyer-brent), [Robert Rich](https://www.clevelandfed.org/people/profiles/r/rich-robert-w), [Raphael Schoenle](https://people.brandeis.edu/~schoenle/), [Giorgio Topa](https://www.newyorkfed.org/research/economists/topa), [Wilbert van der Klaauw](https://www.newyorkfed.org/research/economists/vanderklaauw), and [Wändi Bruine de Bruin](https://priceschool.usc.edu/people/wandi-bruine-de-bruin/) \
-[NY Fed Staff Report No. 1062](https://www.newyorkfed.org/research/staff_reports/sr1062.html)
 
 **[The Financial Origins of Non-Fundamental Risk](https://keshavdogra.github.io/papers/ADS_Nov21.pdf)** \
 with [Sushant Acharya](https://sushantacharya.github.io/) and [Sanjay R Singh](https://ssingh.ucdavis.edu/) \
